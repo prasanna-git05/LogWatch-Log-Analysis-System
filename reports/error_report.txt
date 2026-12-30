@@ -1,0 +1,10 @@
+LOGWATCH ERROR REPORT
+=====================
+
+2026-12-30 10:00:15 ERROR Database connection failed
+2026-12-30 10:00:25 CRITICAL Server unavailable
+2026-12-30 10:00:30 ERROR Payment processing failed
+2026-12-30 14:30:00 ERROR Live monitoring test
+2026-12-30 14:35:00 ERROR Testing live log detection
+2026-12-30 14:40:00 ERROR Testing live detection
+2026-12-30 15:00:00 ERROR Automatic report test
