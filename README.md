@@ -1,4 +1,9 @@
 # LogWatch - Log Analysis & Error Detection System
+<img width="1332" height="1046" alt="image" src="https://github.com/user-attachments/assets/040cc941-1e38-4429-a568-41dac7907c19" />
+<img width="1349" height="1050" alt="image" src="https://github.com/user-attachments/assets/ccb4ab8e-ba75-4fe1-be13-93ebe02f0dbf" />
+<img width="1358" height="1043" alt="image" src="https://github.com/user-attachments/assets/9b344ed8-0799-4557-a2ce-914bd23afa9e" />
+
+
 
 ## About
 LogWatch is a Python-based project that analyzes application logs,
